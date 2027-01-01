@@ -24,4 +24,4 @@
 ## Next week
 - Write the bill of materials with design calculations (I2C plan, motor stall current vs driver rating, battery and regulator, encoder rate).
 - Build a Python maze prototype: simulate a grid and explore it with DFS.
-- Continue with The Missing Semeter course and Bash Quest.
+- Continue with The Missing Semester course and Bash Quest.
